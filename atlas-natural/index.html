@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#234B3D">
+  <title>Atlas Natural</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard" aria-label="Atlas Natural">
+      <span class="brand-mark">AN</span>
+      <span><strong>ATLAS</strong><small>NATURAL</small></span>
+    </a>
+    <nav id="main-nav" aria-label="Menu principal">
+      <a href="#dashboard" data-nav="dashboard"><span>▦</span> Painel</a>
+      <a href="#new" data-nav="new"><span>＋</span> Novo registro</a>
+      <a href="#catalog" data-nav="catalog"><span>◫</span> Catálogo</a>
+      <a href="#completion" data-nav="completion"><span>✎</span> Completar</a>
+      <a href="#books" data-nav="books"><span>▣</span> Livros</a>
+      <a href="#backup" data-nav="backup"><span>⇄</span> Backup</a>
+    </nav>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <button id="menu-toggle" class="icon-button" type="button" aria-label="Abrir menu">☰</button>
+      <div class="topbar-title" id="page-title">Painel</div>
+      <button id="field-mode" class="button secondary" type="button">Modo de campo</button>
+    </header>
+    <section id="app" class="app-content" aria-live="polite"></section>
+  </main>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+  <script src="js/utils.js"></script>
+  <script src="js/database.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

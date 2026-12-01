@@ -1,0 +1,14 @@
+@page { size: A4 portrait; margin: 14mm 16mm; }
+@media print {
+  body { background: white !important; color: #111 !important; }
+  .sidebar, .topbar, .no-print, #toast-root, #modal-root { display: none !important; }
+  main { margin: 0 !important; }
+  .app-content { max-width: none; padding: 0 !important; }
+  .print-sheet {
+    font-size: 11pt; line-height: 1.45;
+  }
+  .print-sheet h1 { color: #234B3D; border-bottom: 2px solid #B49A68; padding-bottom: 5mm; }
+  .print-sheet img { max-width: 70mm; max-height: 70mm; object-fit: contain; break-inside: avoid; }
+  .print-sheet section { break-inside: avoid-page; margin-bottom: 5mm; }
+  .print-sheet .print-columns { columns: 2; column-gap: 8mm; }
+}

@@ -1,0 +1,24 @@
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+.form-group { display: grid; gap: 6px; }
+.form-group.full { grid-column: 1 / -1; }
+.form-group label { font-weight: bold; font-size: 13px; }
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%; border: 1px solid var(--line); background: white;
+  border-radius: 4px; padding: 9px 10px; color: var(--ink);
+}
+.form-group textarea { min-height: 86px; resize: vertical; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+  outline: 2px solid rgba(37,78,85,.18); border-color: var(--petrol);
+}
+.form-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+details.form-section { border: 1px solid var(--line); background: var(--ivory); border-radius: 5px; margin-bottom: 10px; }
+details.form-section summary {
+  padding: 12px 14px; font-weight: bold; color: var(--forest);
+  cursor: pointer; background: rgba(243,238,220,.55);
+}
+details.form-section .form-grid { padding: 14px; }
+.required::after { content: " *"; color: var(--danger); }
+@media (max-width: 620px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .form-group.full { grid-column: auto; }
+}

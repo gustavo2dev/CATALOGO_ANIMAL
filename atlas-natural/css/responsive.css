@@ -1,0 +1,16 @@
+@media (max-width: 900px) {
+  .sidebar { transform: translateX(-100%); transition: transform .2s; box-shadow: 8px 0 30px rgba(0,0,0,.18); }
+  .sidebar.open { transform: translateX(0); }
+  main { margin-left: 0; }
+  .icon-button { display: block; }
+  .topbar { padding: 0 14px; }
+  .app-content { padding: 18px 14px 40px; }
+  .stats-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .section-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .topbar-title { font-size: 18px; }
+  #field-mode { display: none; }
+  .stats-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .page-heading { align-items: flex-start; }
+}
