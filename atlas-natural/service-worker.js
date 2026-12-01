@@ -1,4 +1,4 @@
-const CACHE = "atlas-natural-v2";
+const CACHE = "atlas-natural-v3";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -22,7 +22,8 @@ self.addEventListener("install", event => {
 self.addEventListener("activate", event => {
   event.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))
+      Promise.all(keys.filter(key => key.startsWith("atlas-natural-") && key !== CACHE)
+        .map(key => caches.delete(key)))
     )
   );
   self.clients.claim();
