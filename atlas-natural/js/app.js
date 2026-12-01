@@ -44,6 +44,17 @@ const Atlas = (() => {
       document.body.classList.toggle("field-mode");
       toast(document.body.classList.contains("field-mode") ? "Modo de campo ativo" : "Modo normal ativo");
     });
+    updateNetworkStatus();
+    window.addEventListener("online", updateNetworkStatus);
+    window.addEventListener("offline", updateNetworkStatus);
+  }
+
+  function updateNetworkStatus() {
+    const status = document.getElementById("network-status");
+    if (!status) return;
+    const offline = navigator.onLine === false;
+    status.textContent = offline ? "Offline" : "Online";
+    status.classList.toggle("offline", offline);
   }
 
   async function registerServiceWorker() {

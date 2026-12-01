@@ -28,12 +28,36 @@ Abra `http://localhost:8080`.
 
 ## Publicar no GitHub Pages
 
-1. Envie a pasta `atlas-natural` para o repositório.
-2. Abra **Settings > Pages**.
-3. Selecione a branch e a pasta do projeto.
-4. Aguarde a publicação.
+### Opção recomendada: publicar o projeto inteiro
 
-Como alternativa, copie o conteúdo da pasta para a raiz do repositório.
+1. Envie o repositório para o GitHub.
+2. Abra **Settings > Pages**.
+3. Em **Build and deployment**, selecione **Deploy from a branch**.
+4. Selecione a branch principal e a pasta `/ (root)`.
+5. A aplicação ficará disponível em `https://USUARIO.github.io/REPOSITORIO/atlas-natural/`.
+
+O arquivo `.nojekyll` impede processamento indevido dos arquivos estáticos.
+
+### Publicar apenas a aplicação
+
+Copie o conteúdo de `atlas-natural/` para a raiz do repositório e publique a pasta `/ (root)`.
+Nesse formato, a URL será `https://USUARIO.github.io/REPOSITORIO/`.
+
+Todos os caminhos do aplicativo são relativos. Não utilize caminhos absolutos como `/assets/...`
+nem APIs externas no sistema.
+
+## Funcionamento offline
+
+Na primeira visita com conexão, o navegador salva a interface e seus arquivos no Cache Storage.
+O IndexedDB mantém espécies, observações e mídias.
+
+Depois da primeira abertura completa:
+
+- registros continuam sendo criados e editados sem internet;
+- fotografias e áudio continuam sendo armazenados;
+- o sistema continua abrindo em modo offline;
+- backup e restauração funcionam localmente;
+- nada é enviado ou sincronizado automaticamente.
 
 ## Instalação no Android
 

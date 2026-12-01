@@ -90,6 +90,11 @@ main { margin-left: 220px; min-height: 100vh; }
 }
 .toast-root { position: fixed; right: 18px; bottom: 18px; z-index: 50; display: grid; gap: 8px; }
 .toast { background: var(--forest); color: white; padding: 12px 16px; border-radius: 5px; box-shadow: var(--shadow); }
+.network-status {
+  border: 1px solid var(--line); border-radius: 20px; padding: 5px 9px;
+  color: var(--brown); background: var(--ivory); font-size: 12px; white-space: nowrap;
+}
+.network-status.offline { border-color: var(--danger); color: var(--danger); }
 .modal-backdrop {
   position: fixed; inset: 0; background: rgba(23,39,33,.45); z-index: 40;
   display: grid; place-items: center; padding: 16px;

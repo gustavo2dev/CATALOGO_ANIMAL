@@ -4,8 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#234B3D">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Atlas Natural">
   <title>Atlas Natural</title>
   <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/atlas-natural.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/atlas-natural.svg">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="css/forms.css">
@@ -32,6 +37,7 @@
     <header class="topbar">
       <button id="menu-toggle" class="icon-button" type="button" aria-label="Abrir menu">☰</button>
       <div class="topbar-title" id="page-title">Painel</div>
+      <span id="network-status" class="network-status" role="status">Online</span>
       <button id="field-mode" class="button secondary" type="button">Modo de campo</button>
     </header>
     <section id="app" class="app-content" aria-live="polite"></section>
