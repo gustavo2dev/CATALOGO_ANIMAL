@@ -101,3 +101,61 @@ main { margin-left: 220px; min-height: 100vh; }
 }
 .modal { width: min(620px, 100%); max-height: 90vh; overflow: auto; background: var(--ivory); padding: 20px; border-radius: 6px; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+
+/* Modo Campo */
+.field-eyebrow { margin: 0 0 4px; color: var(--brown); letter-spacing: .12em; font-size: 12px; font-weight: bold; }
+.field-shell { max-width: 900px; margin: 0 auto; }
+.field-actions { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.field-action {
+  min-height: 124px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--ivory); color: var(--ink); text-decoration: none;
+  display: flex; flex-direction: column; justify-content: center; gap: 8px;
+  padding: 18px; box-shadow: var(--shadow);
+}
+.field-action.primary { background: var(--forest); color: white; border-color: var(--forest); }
+.field-action strong { font-size: 21px; }
+.field-action span { font-size: 13px; opacity: .85; }
+.field-save { min-height: 54px; padding-inline: 24px; font-size: 18px; }
+.field-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.field-card { display: grid; grid-template-columns: 120px 1fr; background: var(--ivory); border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
+.field-card img { width: 120px; height: 100%; min-height: 150px; object-fit: cover; }
+.field-card-placeholder { display: grid; place-items: center; min-height: 150px; background: #e2dcc5; color: var(--gold); }
+.field-card-body { padding: 12px; }
+.field-card-body p { margin: 6px 0; }
+.field-card-meta { color: var(--brown); font-size: 12px; margin: 6px 0 8px; }
+.media-preview { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; margin-top: 8px; }
+.preview-item { position: relative; border: 1px solid var(--line); background: white; padding: 5px; border-radius: 5px; }
+.preview-item img { width: 100%; height: 100px; object-fit: cover; }
+.preview-item audio { width: 100%; }
+.preview-remove { margin-top: 5px; width: 100%; border: 1px solid var(--danger); background: white; color: var(--danger); border-radius: 4px; }
+.observation-thumb img { width: 70px; height: 48px; object-fit: cover; margin-top: 6px; }
+
+/* Biblioteca Naturalista */
+.book-shelf { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 18px; align-items: end; padding: 20px 12px 28px; border-bottom: 12px solid var(--brown); }
+.book-card { background: #fbf7e8; border: 1px solid var(--line); border-radius: 3px 8px 8px 3px; box-shadow: 8px 10px 18px rgba(39,53,44,.12); overflow: hidden; }
+.book-cover { width: 100%; height: 220px; object-fit: cover; display: block; }
+.book-cover-empty { display: grid; place-items: center; color: var(--gold); background: var(--forest); font-size: 28px; }
+.book-card-body { padding: 12px; min-height: 150px; }
+.book-card h2 { margin: 0 0 4px; color: var(--forest); font-size: 19px; }
+.book-subtitle { color: var(--brown); font-style: italic; margin-bottom: 7px; }
+.book-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.empty-library { max-width: 600px; margin: 20px auto; }
+.natural-book { max-width: 820px; margin: 0 auto; background: #fffdf5; border: 1px solid var(--line); box-shadow: 12px 16px 30px rgba(39,53,44,.12); }
+.book-page { min-height: 520px; padding: 48px 56px; border-bottom: 1px solid var(--line); }
+.book-cover-page { text-align: center; display: flex; flex-direction: column; justify-content: center; }
+.book-cover-page img { width: 230px; max-height: 280px; object-fit: cover; margin: 0 auto 20px; border: 1px solid var(--line); }
+.book-cover-inscription { width: 230px; height: 280px; margin: 0 auto 20px; display: grid; place-items: center; background: var(--forest); color: var(--gold); font-size: 26px; }
+.book-cover-page h1 { font-size: 38px; color: var(--forest); }
+.book-cover-page h2 { color: var(--brown); }
+.book-toc { line-height: 2; }
+.book-toc a { color: var(--petrol); }
+.chapter-kicker { color: var(--brown); letter-spacing: .1em; }
+.book-page figure { margin: 18px 0; }
+.book-page figure img { width: 100%; max-height: 420px; object-fit: contain; }
+.book-page figcaption { color: var(--brown); font-size: 12px; }
+.book-species-editor { display: grid; gap: 6px; }
+.book-species-row { display: grid; grid-template-columns: 1fr 70px; align-items: center; border: 1px solid var(--line); border-radius: 4px; padding: 8px; }
+.book-species-order { width: 70px; padding: 6px; }
+.reference-list { display: grid; gap: 8px; }
+.reference-item { border-left: 3px solid var(--gold); background: var(--ivory); padding: 10px; }
+.reference-delete-list { display:flex; gap:6px; flex-wrap:wrap; margin-top:10px; }

@@ -5,6 +5,12 @@ Atlas Natural é uma aplicação web estática para catalogação científica de
 ## Recursos
 
 - Cadastro completo de espécies em campo ou em casa
+- Modo Campo com registro rápido por celular
+- Biblioteca Naturalista com estante, leitura e edição de livros
+- Livro com sumário, capítulos, mídias, observações e referências
+- Inclusão de espécies sem duplicação no catálogo
+- Fotografias próprias, desenhos autorais e ilustrações de referência
+- Administração discreta de backup e restauração
 - Identificadores únicos por grupo
 - Observações de campo múltiplas
 - Fotografias e áudio armazenados no IndexedDB

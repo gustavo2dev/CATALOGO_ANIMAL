@@ -1,4 +1,4 @@
-const CACHE = "atlas-natural-v3";
+const CACHE = "atlas-natural-v4";
 const APP_FILES = [
   "./",
   "./index.html",

@@ -11,4 +11,8 @@
   .print-sheet img { max-width: 70mm; max-height: 70mm; object-fit: contain; break-inside: avoid; }
   .print-sheet section { break-inside: avoid-page; margin-bottom: 5mm; }
   .print-sheet .print-columns { columns: 2; column-gap: 8mm; }
+  .natural-book { max-width: none; border: 0; box-shadow: none; }
+  .book-page { break-after: page; min-height: 245mm; padding: 12mm 15mm; }
+  .book-page:last-child { break-after: auto; }
+  .book-cover-page img { max-height: 150mm; }
 }

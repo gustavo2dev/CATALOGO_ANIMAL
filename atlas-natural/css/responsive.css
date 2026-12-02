@@ -14,3 +14,23 @@
   .stats-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .page-heading { align-items: flex-start; }
 }
+
+@media (max-width: 900px) {
+  .book-shelf { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .field-actions { grid-template-columns: 1fr; }
+  .field-action { min-height: 86px; }
+  .field-list { grid-template-columns: 1fr; }
+  .media-preview { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 520px) {
+  .book-shelf { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; padding-inline: 4px; }
+  .book-cover { height: 150px; }
+  .book-card h2 { font-size: 16px; }
+  .book-card-body { min-height: 140px; }
+  .book-card .book-actions .button { min-height: 38px; padding-inline: 8px; }
+  .field-card { grid-template-columns: 92px 1fr; }
+  .field-card img, .field-card-placeholder { width: 92px; min-height: 145px; }
+  .book-page { min-height: 400px; padding: 28px 20px; }
+  .book-cover-page h1 { font-size: 28px; }
+  .book-cover-page img, .book-cover-inscription { width: 180px; height: 220px; }
+}
